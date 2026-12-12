@@ -1,16 +1,26 @@
-## Hi there 👋
+# Sobre Mim:
+Bom dia pessoal, me chamo Lucas Oliveira!
 
-<!--
-**IndexShadow/IndexShadow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um programador front-end e desenvolvedor de jogos iniciante recém formado no curso técnico de Técnico em Desenvolvimento de Sistemas.
+Criei esse perfil para mostrar meus projetos da escola, projetos futuros e meus protótipos de jogos. Espero que curtam.
 
-Here are some ideas to get you started:
+### Social:
+<div>
+  <a href="https://www.youtube.com/@muquifolucas" target="_blank">
+    <img src="https://img.shields.io/badge/Youtube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank">
+  </a>
+  <a href="https://www.instagram.com/luscacets/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Minhas Habilidades:
+
+![HTML](https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Made with Godot](https://img.shields.io/badge/Made%20with-Godot-478CBF?style=for-the-badge&logo=godot%20engine&logoColor=white)
+
+> ### Atualmente estou estudando:
+> 
+> ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
